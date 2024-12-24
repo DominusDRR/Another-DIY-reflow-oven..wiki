@@ -10,3 +10,10 @@ I was looking for the solid state switch (SSR) that will control the oven resist
 ![](https://pbs.twimg.com/media/Gflb-_2XMAA2GMu?format=jpg&name=large)
 
 For $16 I got the SSR and thermocouple, the SSR is around $50 or more so I bought this to get the solid state relay on the cheap.
+
+
+I opened the first temperature controller and this is what the internal PCBs look like (top and bottom, the one on the front for the display is smaller).
+I think my PCB(s) must have the same dimensions and must be designed with those contacts to fit into the terminal block on the back.
+
+
+![](https://pbs.twimg.com/media/GfmNQx-W8AAP0ye?format=jpg&name=large)
