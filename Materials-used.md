@@ -25,3 +25,6 @@ The LCD screen I'm going to use is called MOD-LCD3310
 More details can be found at the following link
 
 [MOD-LCD3310](https://www.olimex.com/Products/Modules/LCD/MOD-LCD3310/open-source-hardware)
+
+While I have decided to use the ATSAML21E18B microcontroller
+
