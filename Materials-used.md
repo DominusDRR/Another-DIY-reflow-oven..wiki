@@ -17,3 +17,11 @@ I think my PCB(s) must have the same dimensions and must be designed with those 
 
 
 ![](https://pbs.twimg.com/media/GfmNQx-W8AAP0ye?format=jpg&name=large)
+
+The LCD screen I'm going to use is called MOD-LCD3310
+
+![](https://www.olimex.com/Products/Modules/LCD/MOD-LCD3310/images/MOD-LCD3310-1.jpg)
+
+More details can be found at the following link
+
+[MOD-LCD3310](https://www.olimex.com/Products/Modules/LCD/MOD-LCD3310/open-source-hardware)
