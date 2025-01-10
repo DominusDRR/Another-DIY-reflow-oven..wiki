@@ -28,3 +28,9 @@ More details can be found at the following link
 
 While I have decided to use the ATSAML21E18B microcontroller
 
+![](https://media.microchip.com/silicon-devices/large/atsaml21e18b-t5x.png)
+
+To store information such as temperatures, times, constants and any other information, I will use an EERAM 47L16 memory
+
+![](https://www.microchip.com/_images/ics/medium-47L16-TSSOP-8.png)
+
