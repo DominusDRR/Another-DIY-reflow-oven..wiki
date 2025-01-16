@@ -5,7 +5,7 @@ The information that needs to be backed up, for now I think there are two types.
 
 The temperature curve has 4 important points
 
-![](https://scontent.fuio10-1.fna.fbcdn.net/v/t39.30808-6/473035817_10162528433577342_3473921982719351811_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k6T6lAwZ7jAQ7kNvgEzPikV&_nc_zt=23&_nc_ht=scontent.fuio10-1.fna&_nc_gid=AIpzvi4NFcR6_nE28YcYOZo&oh=00_AYCpyDreXGXV4Ano2FTjEUNDxEroniWHZxMGDGARz5vaWQ&oe=67861E3F)
+![](https://pbs.twimg.com/media/Ghazo9ZWAAAlgy8?format=jpg&name=large)
 
 The constants are 32-bit float type, so 4 bytes of each are needed.
 
