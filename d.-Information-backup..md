@@ -11,9 +11,9 @@ The constants are 32-bit float type, so 4 bytes of each are needed.
 
 So, we have a table that should hold that information and it looks like this image.
 
-![](https://scontent.fuio10-1.fna.fbcdn.net/v/t39.30808-6/473132689_10162528436147342_1066781501980908943_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WPN5pfuAqKwQ7kNvgEEazXo&_nc_zt=23&_nc_ht=scontent.fuio10-1.fna&_nc_gid=ABdgQxDDlbUmQo1ojgWtL10&oh=00_AYCCrNX3K_Ybps_YtybIeM9vj2Cfh8iYzV-_0BDT_Z2RUQ&oe=67861E89)
+![](https://pbs.twimg.com/media/Gha3WOhWgAAckxg?format=png&name=small)
 
-The last two bytes correspond to the 16-bit CRC value of all the previous values. This way, it can be determined that everything stored in the 24 bytes is something useful and logical.
+The last four bytes correspond to the 36-bit CRC value of all the previous values. This way, it can be determined that everything stored in the 28 bytes is something useful and logical.
 
 I think it will stay like this for the moment, I was thinking that possibly there should be "more temperature curves" with their important points and maybe different constants for other PID controllers, but for the moment I will leave it like this.
 
